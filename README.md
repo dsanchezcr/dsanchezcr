@@ -171,7 +171,7 @@ Have a question about my work, talks, projects, or experience? **Ask my AI twin*
 
 A little easter egg powered by my own open-source package [`@dsanchezcr/colonesexchangerate`](https://github.com/dsanchezcr/ColonesExchangeRate) 🇨🇷
 <!-- COLONES-RATE:START -->
-> **🇨🇷 Costa Rica exchange rate** — updated `2026-12-31`
+> **🇨🇷 Costa Rica exchange rate** — updated `2027-01-01`
 >
 > - 💵 **1 USD** = ₡452.34 _(sale)_ · ₡445.05 _(purchase)_
 > - 💶 **1 EUR** = ₡477.15
